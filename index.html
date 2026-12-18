@@ -1,33 +1,107 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="xiazsa Lab，关于 AI 创作、开发协作与表达工具的个人项目与实践。">
-<title>xiazsa Lab — 项目与实践</title>
-<link rel="stylesheet" href="style.css"><link rel="icon" href="assets/mark.svg" type="image/svg+xml"><meta name="theme-color" content="#111111">
-<link rel="canonical" href="https://xiazongchi.fun/"><meta property="og:url" content="https://xiazongchi.fun/"></head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>xiazsa Lab · 创作工具与产品实践</title>
+  <meta name="description" content="从《寄居蟹》第 6 镜走进映序 FrameWeave，查看素材、分镜和声音怎样接成一部短片。另有 ClaudeBrainDuel 和 PPTX-TO-SPEECH 两个工具项目。">
+  <link rel="canonical" href="https://xiazsa.github.io/xiazsa-lab/">
+  <meta property="og:url" content="https://xiazsa.github.io/xiazsa-lab/">
+  <meta property="og:title" content="xiazsa Lab · 创作工具与产品实践">
+  <meta property="og:description" content="一个镜头，六份素材。点进一部短片的制作画布，看看我如何设计创作工具。">
+  <meta property="og:image" content="https://xiazsa.github.io/xiazsa-lab/assets/workflow/57.webp">
+  <meta name="theme-color" content="#111111">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
 <body id="top">
-<a class="skip" href="#projects">跳至精选项目</a>
-<header><a class="brand" href="index.html" aria-label="xiazsa Lab 首页">xiazsa<span>Lab</span></a><nav aria-label="主导航"><a href="#projects">作品</a><a href="#practice">实践</a><a class="optional" href="https://github.com/xiazsa">GitHub</a></nav></header>
+<a class="skip" href="#projects">跳至项目目录</a>
+<header>
+  <a class="brand" href="index.html" aria-label="xiazsa Lab 首页">xiazsa<span>Lab</span></a>
+  <nav aria-label="主导航"><a href="#projects">作品</a><a href="#practice">实践</a><a class="optional" href="https://github.com/xiazsa">GitHub</a></nav>
+</header>
 <main>
-<section class="hero" aria-labelledby="hero-title">
-<div class="hero-word"><div class="micro">xiazsa / 项目与实践</div><h1 id="hero-title">构建</h1><div class="caption"><span>xiazsa 的个人实验室</span><span>软件 / 工具 / 实践</span></div></div>
-<div class="hero-copy"><div class="signal">产品设计与实现</div><h2>把模型能力<span>做成创作工具。</span></h2><p>从映序开始，看我如何拆分平面与动画创作者的任务，设计生成入口，在速度、控制力与使用成本之间做取舍。</p><a class="cta" href="#projects">进入作品目录</a></div>
-</section>
-<div class="ticker" aria-label="关注领域"><span>AI 创作</span><span>开发协作</span><span>表达工具</span><span>从想法到实现</span></div>
-<section class="home-feature"><a href="frameweave.html"><img src="assets/workflow/240.webp" width="1000" height="562" alt="寄居蟹短片中的建筑蓝图画面"><div><p class="micro">平台项目 / 映序 FrameWeave</p><h2>映序：图像与视频<br>创作工作站。</h2><p>为平面与动画创作者连接生成模型、工作节点、作品库和无限画布。从生成入口的选择、参考图的分工到异常状态处理，看具体的产品取舍，再进入《寄居蟹》的实际制作画布。</p><span class="project-link">了解映序与制作案例</span></div></a></section><section class="projects" id="projects" aria-labelledby="projects-title"><div class="section-top"><h2 id="projects-title">正在做的事</h2><p>三个项目，三种具体问题。</p></div>
-<div class="project-grid">
-<article class="project"><span class="category">AIGC 创作平台</span><h3>映序<small>FrameWeave</small></h3><p>将创作工作台、画布、任务队列与作品管理连接起来，由 Worker 承接生成任务。</p><div class="meta">Next.js / FastAPI / Worker</div><a class="project-link" href="frameweave.html">阅读项目案例</a><p class="note">源码已公开，运行环境需自行配置。</p></article>
-<article class="project"><span class="category">开发协作工具</span><h3>Claude<br>BrainDuel</h3><p>Master 负责规划与审查，Worker 执行实现。通过终端面板查看事件、Git 差异、测试和每轮报告。</p><div class="meta">Claude Code CLI / GPL-3.0</div><a class="project-link" href="https://github.com/xiazsa/ClaudeBrainDuel">查看 GitHub 仓库</a><p class="note">项目说明与源码见仓库。</p></article>
-<article class="project"><span class="category">演示讲稿工具</span><h3>PPTX<br>TO SPEECH</h3><p>解析 PPTX，逐页生成与编辑讲稿，支持结合 PDF 页面图像理解内容，再把讲稿写回 PPTX 备注或导出为 TXT。</p><div class="meta">TypeScript / React</div><a class="project-link" href="https://github.com/xiazsa/PPTX-TO-SPEECH">查看 GitHub 仓库</a><p class="note">项目说明与源码见仓库。</p></article>
-</div></section>
-<section class="practice" id="practice" aria-labelledby="practice-title"><div><h2 id="practice-title">想清楚。<br>再做出来。</h2><p class="intro">这里的实践，围绕项目中的具体问题展开：创作如何组织，协作如何发生，内容如何表达。</p></div><div class="practice-list">
-<details open><summary>把创作组织成工作流</summary><p>FrameWeave 将工作台、画布、队列、作品管理与 Worker 放在同一条创作链路中。关注的不只是生成动作，也包括任务与结果如何被组织。</p></details>
-<details><summary>让协作进入开发过程</summary><p>ClaudeBrainDuel 以 Claude Code CLI 为基础，探索双脑协作开发。实现与使用方式以项目仓库中的说明为准。</p></details>
-<details><summary>从页面到讲稿</summary><p>PPTX-TO-SPEECH 把逐页内容整理为可编辑的讲稿，并支持将讲稿写入 PPTX 备注。以 TypeScript 和 React 构建。</p></details>
-</div></section>
-<section class="opensource" aria-labelledby="opensource-title"><div><h2 id="opensource-title">也从他人的<br>工作中学习。</h2><p>开源探索是这个实验室的一部分。个人项目与 Fork 分开呈现，让来源、边界与贡献保持清楚。</p></div><div class="fork-note"><h3>关于 Forks</h3><p>Fork 项目的原始工作归属于上游作者，项目来源、作者与许可证以原仓库为准。Fork 不作为个人原创作品展示。</p><a href="https://github.com/xiazsa?tab=repositories&amp;type=fork">浏览 GitHub 上的 Forks</a></div></section>
-<section class="contact" aria-labelledby="contact-title"><div class="contact-top"><div><h2 id="contact-title">接着，做点什么。</h2><p>在 GitHub 了解项目，交流具体的想法。</p></div><a class="cta" href="https://github.com/xiazsa">访问 GitHub</a></div><footer><span>xiazsa Lab · 个人作品与实践</span><a href="#top">回到顶部</a></footer></section>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-word">
+      <div class="micro">xiazsa / 个人作品集</div>
+      <h1 id="hero-title">作品</h1>
+      <a class="hero-frames" href="frameweave.html#film" aria-label="观看《寄居蟹》完整短片">
+        <img src="assets/workflow/240.webp" alt="" width="1000" height="562">
+        <img src="assets/workflow/124.webp" alt="" width="1000" height="566">
+        <img src="assets/workflow/58.webp" alt="" width="1000" height="563">
+      </a>
+      <div class="caption"><span>产品设计与开发</span><span>创作 · 协作 · 表达</span></div>
+    </div>
+    <div class="hero-copy">
+      <div class="signal">从《寄居蟹》第 6 镜开始</div>
+      <h2>一个镜头，<span>六份素材。</span></h2>
+      <p>改一段三秒的镜头，得先找齐首帧、尾帧、角色、两张环境图和一句旁白。我把它们连在映序的画布上，点开镜头，就能回到每一份素材。</p>
+      <a class="cta" href="workflow.html?node=n124">在画布里看这一镜 <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+  <nav class="ticker" aria-label="快速浏览">
+    <a href="frameweave.html#film">看短片 · 01:50</a>
+    <a href="frameweave.html">读制作案例</a>
+    <a href="#projects">选一个工具</a>
+    <a href="#practice">看设计取舍</a>
+  </nav>
+  <section class="home-feature" aria-labelledby="feature-title">
+    <a href="frameweave.html">
+      <img src="assets/workflow/57.webp" width="1000" height="563" alt="海底的寄居蟹背着一栋公寓楼，阳光从海面照下来">
+      <div>
+        <p class="micro">映序 FrameWeave / 短片制作案例</p>
+        <h2 id="feature-title">昨天三公里。<br>今天在公海。</h2>
+        <p>一个租客发现，通勤距离每天都在变。镜头拉远，租客住的楼竟在一只寄居蟹背上。这个笑点要同时靠景别、动作和旁白成立。</p>
+        <p>为什么同样是两张图，界面要问清各自的用途？为什么换掉一张尾帧，还得回看下一镜？</p>
+        <span class="project-link">走进《寄居蟹》的制作过程</span>
+      </div>
+    </a>
+  </section>
+  <section class="projects" id="projects" aria-labelledby="projects-title">
+    <div class="section-top"><h2 id="projects-title">项目目录</h2><p>从创作、代码到演示文稿</p></div>
+    <div class="project-grid">
+      <article class="project">
+        <span class="category">01 / 图像与短片</span>
+        <h3>映序<small>FrameWeave</small></h3>
+        <p>先在创作台试构图、试动作。再到画布上接好设定图、分镜和声音。生成过程中切换页面，回到任务列表仍能查看进度与结果。</p>
+        <div class="meta">Next.js / FastAPI / ComfyUI</div>
+        <a class="project-link" href="frameweave.html#interface">看实际工作台</a>
+        <a class="secondary-link" href="https://github.com/xiazsa/frameweave">源码与部署说明 ↗</a>
+      </article>
+      <article class="project">
+        <span class="category">02 / 开发协作</span>
+        <h3>Claude<br>BrainDuel</h3>
+        <p>把长时间运行的开发任务拆成多轮。Master 规划和验收，Worker 编写代码、执行测试。回来时可以对照每轮报告与 Git 差异，定位还要改的地方。</p>
+        <div class="meta">TypeScript / Claude Code CLI</div>
+        <a class="project-link" href="https://github.com/xiazsa/ClaudeBrainDuel">查看协作流程与源码 ↗</a>
+        <span class="secondary-link">本地终端工具</span>
+      </article>
+      <article class="project">
+        <span class="category">03 / 演示与表达</span>
+        <h3>PPTX<br>TO SPEECH</h3>
+        <p>让讲稿跟着幻灯片走。逐页提取内容，按需结合 PDF 页面图像生成草稿。修改后可以写回原文件的演讲者备注，或导出纯文本。</p>
+        <div class="meta">TypeScript / React / PPTX</div>
+        <a class="project-link" href="https://github.com/xiazsa/PPTX-TO-SPEECH">查看讲稿工具源码 ↗</a>
+        <span class="secondary-link">逐页编辑与导出</span>
+      </article>
+    </div>
+  </section>
+  <section class="practice" id="practice" aria-labelledby="practice-title">
+    <div><h2 id="practice-title">结果出来了，<br>从哪儿接着改？</h2><p class="intro">重做一段镜头、排查一处改动、讲清一张图表。三个工具都得让人找得回上一次做决定的地方。</p></div>
+    <div class="practice-list">
+      <details open><summary>改镜头时，留下素材之间的关系</summary><p>我把创作台和画布分开。想看一张图的效果时，不用先搭整张画布。到了连续分镜阶段，再把选中的结果连到后续镜头，方便追溯和替换。</p></details>
+      <details><summary>看代码时，留下每轮验收的依据</summary><p>一次长任务可能经历多轮修复。我把改动、测试和审查意见放在同一轮报告里。即使中途离开，也能从最后一次没通过的检查接着看。</p></details>
+      <details><summary>交付讲稿时，回到演讲者熟悉的页面</summary><p>演讲者最后面对的是一页页幻灯片。我让讲稿可以逐页修改、写回备注。换一张图表时，讲稿也能在那一页重新调整。</p></details>
+    </div>
+  </section>
+  <section class="opensource" aria-labelledby="opensource-title">
+    <div><h2 id="opensource-title">项目从哪来</h2><p>映序沿用了 ViewComfy 的工作台基础和 Infinite Canvas 的画布能力。我在两者之间补上了账号权限、任务调度、作品复用和开发者接口。</p></div>
+    <div class="fork-note"><h3>开源项目与贡献范围</h3><p>这里展示我参与设计和开发的项目。用于学习和跟踪更新的 <a class="inline-ref" href="https://github.com/xiazsa?tab=repositories&amp;type=fork">Fork 仓库</a> 单独列出，作者和许可证以原项目为准。</p><a href="https://github.com/xiazsa/frameweave/blob/main/NOTICE.md">阅读映序的来源说明 ↗</a></div>
+  </section>
+  <section class="contact" aria-labelledby="contact-title">
+    <div class="contact-top"><div><h2 id="contact-title">带着问题来看代码。</h2><p>可以从某个镜头、某次失败，或者一页难讲的幻灯片聊起。</p></div><a class="cta" href="https://github.com/xiazsa">在 GitHub 找到我 ↗</a></div>
+    <footer><span>xiazsa Lab · 个人作品集</span><a href="#top">回到顶部 ↑</a></footer>
+  </section>
 </main>
-</body></html>
-
+</body>
+</html>

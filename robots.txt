@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://xiazongchi.fun/sitemap.xml
+Sitemap: https://xiazsa.github.io/xiazsa-lab/sitemap.xml

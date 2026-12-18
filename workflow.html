@@ -1,7 +1,63 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>寄居蟹 · 交互工作流 — xiazsa Lab</title><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="workflow.css"></head><body>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>《寄居蟹》制作画布 · 映序 · xiazsa Lab</title>
+  <meta name="description" content="从一段镜头回到角色设定、首尾帧和声音。浏览《寄居蟹》的 241 个节点与 652 条连线，搜索素材或观看完整短片。">
+  <link rel="canonical" href="https://xiazsa.github.io/xiazsa-lab/workflow.html">
+  <meta property="og:image" content="https://xiazsa.github.io/xiazsa-lab/assets/workflow/57.webp">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="workflow.css">
+  <script src="workflow.js" defer></script>
+</head>
+<body>
 <main class="canvas-app" id="canvas-app">
-<header class="canvas-header"><a href="frameweave.html#workflow" target="_top" class="canvas-brand">xiazsa<span>Lab</span></a><div class="canvas-title"><strong>寄居蟹</strong><span>循环房东实验版 · 制作画布</span></div><button id="fullscreen" aria-label="切换全屏">全屏</button></header>
-<nav class="chapters" aria-label="工作流阶段"><button data-group="all" aria-pressed="true">完整画布</button><button data-group="world">世界设定</button><button data-group="storyboard">分镜首尾帧</button><button data-group="motion">动态镜头</button><button data-group="sound">声音设计</button><button data-group="experiment">风格实验</button><button data-group="final">成片</button></nav>
-<div class="canvas-body"><section class="viewport" id="viewport" aria-label="可拖动与缩放的工作流画布" tabindex="0"><svg id="graph" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="真实节点与连接关系"><g id="edges"></g><g id="nodes"></g></svg><div id="loading" role="status">正在展开工作流…</div><div class="zoom-tools"><button id="zoom-out" aria-label="缩小画布">−</button><output id="zoom-label">全景</output><button id="zoom-in" aria-label="放大画布">＋</button><button id="fit">适应视野</button></div><p class="canvas-help">拖动浏览 · 滚轮缩放 · 点击节点查看</p></section>
-<aside class="inspector" id="inspector" aria-label="节点详情"><label class="search-label">查找节点<input type="search" id="node-search" placeholder="例如：房东、S06、配音" autocomplete="off"></label><div id="search-results" aria-live="polite"></div><div id="inspector-content"><span class="eyebrow">一部短片的制作现场</span><h1>让每一步，<br>都有来处。</h1><p>从角色、场景与首尾帧，到动态镜头、配音、混音和最终成片。这里保留原画布的节点位置与连接关系。</p><div class="graph-stats"><div><strong id="node-count">—</strong><span>真实节点</span></div><div><strong id="edge-count">—</strong><span>连接关系</span></div></div><p class="muted">选择上方阶段快速定位，或点开任意节点查看素材及上下游连接。</p><button class="primary" id="watch-film">观看完整短片</button></div></aside></div>
-<footer><span>真实工作流 · 只读公开版</span><span>保留原始结构，展示界面重新设计</span></footer></main><script src="workflow.js" defer></script></body></html>
+  <header class="canvas-header">
+    <a href="frameweave.html#workflow" target="_top" class="canvas-brand" aria-label="返回映序案例">xiazsa<span>Lab</span></a>
+    <div class="canvas-title"><strong>寄居蟹</strong><span>循环房东实验版 · 只读制作画布</span></div>
+    <button id="fullscreen" aria-label="切换全屏">全屏</button>
+  </header>
+  <nav class="chapters" aria-label="定位到制作阶段">
+    <button data-group="all" aria-pressed="true">完整画布</button>
+    <button data-group="world">世界设定</button>
+    <button data-group="storyboard">分镜首尾帧</button>
+    <button data-group="motion">动态镜头</button>
+    <button data-group="sound">声音设计</button>
+    <button data-group="experiment">风格实验</button>
+    <button data-group="final">成片</button>
+  </nav>
+  <div class="canvas-body">
+    <section class="viewport" id="viewport" aria-label="制作画布。拖动或用方向键移动，加减键缩放" tabindex="0">
+      <svg id="graph" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="分镜、素材及连接关系"><g id="edges"></g><g id="nodes"></g></svg>
+      <div id="loading" role="status">正在载入分镜与连线…</div>
+      <div class="zoom-tools">
+        <button id="zoom-out" aria-label="缩小画布">−</button>
+        <output id="zoom-label">全景</output>
+        <button id="zoom-in" aria-label="放大画布">＋</button>
+        <button id="fit">适应视野</button>
+      </div>
+      <p class="canvas-help">拖动浏览 · 滚轮缩放 · 点选素材</p>
+    </section>
+    <aside class="inspector" id="inspector" aria-label="搜索和查看素材">
+      <label class="search-label">查找素材<input type="search" id="node-search" placeholder="输入房东、S06 或配音" autocomplete="off"></label>
+      <div id="search-results" aria-live="polite"></div>
+      <div id="inspector-content">
+        <span class="eyebrow">《寄居蟹》制作档案</span>
+        <h1>从一镜，<br>找到下一镜。</h1>
+        <p>打开第 6 镜，点「上游素材」里的尾帧。再看它连到的下一镜，房东背着楼去了哪里？</p>
+        <button class="primary" id="start-shot" disabled>从第 6 镜看起</button>
+        <button class="secondary" id="watch-film" disabled>看完整短片 · 01:50</button>
+        <div class="graph-stats">
+          <div><strong id="node-count">—</strong><span>素材与镜头</span></div>
+          <div><strong id="edge-count">—</strong><span>连线</span></div>
+        </div>
+        <p class="muted">选择上方阶段可以移动视野。点开节点查看原图、播放片段或听旁白。4 个画风参考只保留位置与连线。</p>
+      </div>
+    </aside>
+  </div>
+  <footer><a href="frameweave.html#decisions" target="_top">← 返回第 6 镜拆解</a><span>只读展示 · 不提交生成任务</span></footer>
+</main>
+<noscript>浏览画布需要 JavaScript。<a href="frameweave.html#film" target="_top">直接观看短片</a></noscript>
+</body>
+</html>

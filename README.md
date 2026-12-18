@@ -1,38 +1,46 @@
 # xiazsa Lab
 
-个人作品集，展示映序 FrameWeave、ClaudeBrainDuel 和 PPTX-TO-SPEECH。采用黑白海报设计，纸白、墨黑与信号红组成共享样式。
+[作品集首页](https://xiazsa.github.io/xiazsa-lab/) · [映序项目笔记](https://xiazsa.github.io/xiazsa-lab/frameweave.html) · [《寄居蟹》放映室](https://xiazsa.github.io/xiazsa-lab/frameweave.html#film) · [打开制作画布](https://xiazsa.github.io/xiazsa-lab/workflow.html)
 
-## 页面
+我做了三件工具，分别用来制作短片、检查代码和撰写演示讲稿。这里从一部短片讲起。你可以看成片，也可以挑一镜，沿着画布找回当时用过的图像和声音。
 
-- `index.html`：项目目录、工程实践与 GitHub 入口。
-- `frameweave.html`：真实界面截图、重设计演示、短片播放与嵌入式交互画布。
-- `workflow.html`、`workflow.css`、`workflow.js`：可缩放、拖动、搜索和浏览上下游的只读工作流。
-- `style.css`、`showcase.js`：共享样式及界面演示切换。
-- `assets/workflow/`：经作者指定公开的《寄居蟹》工作流素材、网页播放副本与精简节点数据。
-- `assets/screens/`：裁去账号和旧品牌栏的真实运行截图。
+[![《寄居蟹》第 6 镜。海底，一只寄居蟹背着整栋住宅楼。](assets/workflow/57.webp)](https://xiazsa.github.io/xiazsa-lab/workflow.html?node=n124)
 
-## 展开真实制作过程
+## 如果只看一个镜头
 
-[打开交互画布](https://xiazsa.github.io/xiazsa-lab/workflow.html) · [阅读完整案例](https://xiazsa.github.io/xiazsa-lab/frameweave.html)
+打开[第 6 镜「楼下竟然是蟹」](https://xiazsa.github.io/xiazsa-lab/workflow.html?node=n124)，播放画面，再沿着上游列表寻找三条线索。
 
-![寄居蟹 · 循环房东实验版](assets/workflow/240.webp)
+| 线索 | 可以看到什么 |
+| --- | --- |
+| [首帧](https://xiazsa.github.io/xiazsa-lab/workflow.html?node=n57)与[尾帧](https://xiazsa.github.io/xiazsa-lab/workflow.html?node=n58) | 旧楼和寄居蟹在画面中逐渐变小，周围的海床露出来。 |
+| [房东的旁白](https://xiazsa.github.io/xiazsa-lab/workflow.html?node=n164) | 一句关于地段的解释，和海底的画面形成反差。 |
+| [下一镜「背楼横行」](https://xiazsa.github.io/xiazsa-lab/workflow.html?node=n125) | 第 6 镜的尾帧也连到了下一镜。修改参考图时，可以沿线索检查受影响的镜头。 |
 
-241 个节点、652 条连线，保留原画布布局与连接关系。点击创作阶段定位，点开节点浏览图片、播放视频或音频，并追溯上下游。支持全屏、节点搜索及键盘缩放和平移。
+完整画布保留 241 个节点和 652 条连线。157 个图像节点、47 个视频节点和 37 个声音节点分布在六个制作阶段。四个画风参考节点只保留位置与连线。页面支持搜索、拖动、缩放、上下游跳转和按需播放，浏览时不会发起生成请求。
 
-![真实创作台功能区](assets/screens/frameweave-real.png)
+## 三个项目
 
-真实截图与重设计演示分别标注。工作流公开数据只保留展示所需的标题、类型、坐标、连线与本站媒体路径；不包含账号、原始内部标识、服务地址、凭据、生成提示词或运行配置。四个外部画风参考节点保留结构，不再分发原始参考图片。
+| 项目 | 我想解决的问题 | 入口 |
+| --- | --- | --- |
+| 映序 FrameWeave | 让图像、视频、声音和任务记录在分镜之间接得上。 | [案例](https://xiazsa.github.io/xiazsa-lab/frameweave.html) · [源码](https://github.com/xiazsa/frameweave) |
+| ClaudeBrainDuel | 长时间运行的开发任务，怎样逐轮检查改动和测试结果？ | [源码与使用说明](https://github.com/xiazsa/ClaudeBrainDuel) |
+| PPTX-TO-SPEECH | 演示稿改完后，怎样把讲稿和对应页面一起交付？ | [源码](https://github.com/xiazsa/PPTX-TO-SPEECH) |
 
-公开展示不代表放弃作品权利。短片、图像和声音素材的使用需取得作者许可；上游软件许可见对应项目仓库。
+## 本机预览
 
-无需安装前端依赖。可用任意静态服务器托管；本机预览：
+这是一个静态站点。克隆仓库后，在包含 `index.html` 的目录运行以下命令。
 
 ```sh
 python -m http.server 8765 --bind 127.0.0.1
 ```
 
-生产部署上传三个 HTML、两个 CSS、两个 JS、`assets/`、`robots.txt` 和 `sitemap.xml`。历史设计稿、原始画布导出包和内部审阅记录不属于正式站点产物。此仓库不包含服务器地址、SSH 密钥或生产环境配置。
+打开 [http://127.0.0.1:8765/](http://127.0.0.1:8765/)。工作流浏览器通过 HTTP 请求读取 `graph.json`，直接双击 HTML 文件可能无法载入画布。
 
-网页以静态文件提供工作流浏览与媒体播放，不连接 AIGC 生产环境或消耗生成额度。视频与音频按需加载。Fork 仓库的上游归属保持明确。
+- [index.html](index.html) 展示项目目录和设计实践。
+- [frameweave.html](frameweave.html) 串联产品取舍、镜头对照、实际界面、短片与验证记录。
+- [workflow.html](workflow.html) 与 [workflow.js](workflow.js) 读取[公开图数据](assets/workflow/graph.json)。将节点 ID 写进 `?node=n124` 可以直接打开某一镜。
+- [assets/screens](assets/screens) 存放界面截图，[assets/workflow](assets/workflow) 存放网页播放副本。画布采用只读展示界面，不能在这里编辑或运行原项目。
 
-临时展示地址：[GitHub Pages](https://xiazsa.github.io/xiazsa-lab/)。正式域名 `xiazongchi.fun` 的阿里云部署已完成，备案已提交、审核中；最新外网检查 HTTP 被备案拦截，HTTPS 连接重置。审核通过后再验收正式域名和证书续期。
+## 作品与来源
+
+短片、图像和声音仅供浏览与交流。转载、改编或用于其他项目请先取得作者许可。各软件项目的上游归属和许可见对应仓库。
